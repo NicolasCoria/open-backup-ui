@@ -53,7 +53,7 @@ export async function GET(request: NextRequest) {
         'Authorization': `Bearer ${token}`,
         'Content-Type': 'application/json',
         'Accept': 'application/json',
-        'x-api-version': '1.3-rev1',
+        'x-api-version': '1.2-rev0',
       },
     });
 
@@ -68,7 +68,7 @@ export async function GET(request: NextRequest) {
             'Authorization': `Bearer ${newToken}`,
             'Content-Type': 'application/json',
             'Accept': 'application/json',
-            'x-api-version': '1.3-rev1',
+            'x-api-version': '1.2-rev0',
           },
         });
       }
@@ -129,7 +129,7 @@ export async function POST(request: NextRequest) {
     }
 
     const body = await request.json();
-    const apiVersion = request.headers.get('x-api-version') || '1.3-rev1';
+    const apiVersion = request.headers.get('x-api-version') || '1.2-rev0';
     const fullUrl = `${baseUrl}/api/v1/jobs`;
 
     let response = await fetch(fullUrl, {

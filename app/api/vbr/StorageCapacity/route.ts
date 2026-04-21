@@ -43,7 +43,7 @@ export async function GET(request: NextRequest) {
             headers: {
                 'Authorization': `Bearer ${token}`,
                 'Accept': 'application/json',
-                'x-api-version': '1.3-rev1',
+                'x-api-version': '1.2-rev0',
             }
         });
 
@@ -58,7 +58,7 @@ export async function GET(request: NextRequest) {
                     headers: {
                         'Authorization': `Bearer ${token}`,
                         'Accept': 'application/json',
-                        'x-api-version': '1.3-rev1',
+                        'x-api-version': '1.2-rev0',
                     }
                 });
             }
@@ -79,7 +79,7 @@ export async function GET(request: NextRequest) {
                     headers: {
                         'Authorization': `Bearer ${currentToken}`,
                         'Accept': 'application/json',
-                        'x-api-version': '1.3-rev1',
+                        'x-api-version': '1.2-rev0',
                     }
                 });
                 if (!filesRes.ok) {

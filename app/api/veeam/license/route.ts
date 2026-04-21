@@ -49,7 +49,7 @@ export async function GET(request: NextRequest) {
             method: 'GET',
             headers: {
                 'Authorization': `Bearer ${token}`,
-                'x-api-version': '1.3-rev1',
+                'x-api-version': '1.2-rev0',
                 'Accept': 'application/json'
             },
             // eslint-disable-next-line @typescript-eslint/no-require-imports
@@ -65,7 +65,7 @@ export async function GET(request: NextRequest) {
                     method: 'GET',
                     headers: {
                         'Authorization': `Bearer ${newToken}`,
-                        'x-api-version': '1.3-rev1',
+                        'x-api-version': '1.2-rev0',
                         'Accept': 'application/json'
                     },
                     // eslint-disable-next-line @typescript-eslint/no-require-imports

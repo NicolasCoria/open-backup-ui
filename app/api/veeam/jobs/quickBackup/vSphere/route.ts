@@ -21,7 +21,7 @@ export async function POST(request: NextRequest) {
             headers: {
                 'Authorization': authHeader,
                 'Content-Type': 'application/json',
-                'x-api-version': '1.3-rev1'
+                'x-api-version': '1.2-rev0'
             },
             body: JSON.stringify(body)
         });

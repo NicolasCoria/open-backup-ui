@@ -28,7 +28,7 @@ async function proxy(request: NextRequest, { params }: { params: Promise<{ id: s
                 'Authorization': authHeader,
                 'Content-Type': 'application/json',
                 'Accept': 'application/json',
-                'x-api-version': '1.3-rev1',
+                'x-api-version': '1.2-rev0',
             },
             body: '{}' // Empty body for action
         };

@@ -37,7 +37,7 @@ export async function GET(request: NextRequest) {
         let response = await fetch(url, {
             headers: {
                 'Authorization': `Bearer ${token}`,
-                'x-api-version': '1.3-rev1',
+                'x-api-version': '1.2-rev0',
                 'Accept': 'application/json',
             },
         });
@@ -50,7 +50,7 @@ export async function GET(request: NextRequest) {
                 response = await fetch(url, {
                     headers: {
                         'Authorization': `Bearer ${newToken}`,
-                        'x-api-version': '1.3-rev1',
+                        'x-api-version': '1.2-rev0',
                         'Accept': 'application/json',
                     },
                 });

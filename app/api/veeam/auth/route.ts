@@ -76,7 +76,7 @@ export async function POST(request: NextRequest) {
     const headers: HeadersInit = {
       'Content-Type': 'application/x-www-form-urlencoded',
       'Accept': 'application/json',
-      'x-api-version': '1.3-rev1',
+      'x-api-version': '1.2-rev0',
     };
 
     let requestBody: string;

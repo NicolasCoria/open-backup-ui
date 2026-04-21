@@ -21,7 +21,7 @@ export async function DELETE(request: NextRequest, { params }: { params: Promise
             method: 'DELETE',
             headers: {
                 'Authorization': authHeader,
-                'x-api-version': '1.3-rev1',
+                'x-api-version': '1.2-rev0',
                 'Accept': 'application/json',
             },
         });
